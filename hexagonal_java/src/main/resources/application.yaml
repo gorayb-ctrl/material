@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: hexagonal
+gorayb:
+  client:
+    address:
+      url: http://localhost:8082/addresses
